@@ -1,7 +1,7 @@
 1. [RasPike Wiki PC_win10_setupページの「Raspberry Pi Imagerのインストール」の手順](https://github.com/ETrobocon/RasPike/wiki/PC_win10_setup#raspberry-pi-imagerのインストール)に従い、ラズパイで使用するSDカードにPCからイメージを書き込むための準備を行う。
 
 1. ラズパイ上のGUIベースアプリケーションを手元で操作できるようにするためにXサーバーを開発PC上に準備する。
-   1. 以下のURLよりVcXsrvを導入する。<br>https://www.xquartz.org/
+   1. 以下のURLよりVcXsrvを導入する。<br>https://sourceforge.net/projects/vcxsrv/
    1. 設定すると同梱されているplink.exeが不良のため「plink: unknown option -ssh」というエラーが発生する。
    1. 以下のURLよりplink.exeを単体でダウンロードしてc:¥Program Files¥VcXsrvへ移動する。<br>https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html<br>
 ![image](https://user-images.githubusercontent.com/32895781/236963353-001e35df-6f23-45b7-b394-b0e3fa2211a6.png)
