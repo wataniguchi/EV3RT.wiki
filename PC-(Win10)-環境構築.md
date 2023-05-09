@@ -3,7 +3,10 @@
 1. ラズパイ上のGUIベースアプリケーションを手元で操作できるようにするためにXサーバーを開発PC上に準備する。
    1. 以下のURLよりVcXsrvを導入する。<br>https://www.xquartz.org/
    1. 設定すると同梱されているplink.exeが不良のため「plink: unknown option -ssh」というエラーが発生する。
-   1. 以下のURLよりplink.exeを単体でダウンロードしてc:¥Program Files¥VcXsrvへ移動する。<br>https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
-   1. 設定例:
-   1. デスクトップに保存した設定ファイルをダブルクリックするだけでラズパイへsshできる。
+   1. 以下のURLよりplink.exeを単体でダウンロードしてc:¥Program Files¥VcXsrvへ移動する。<br>https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html<br>
+![image](https://user-images.githubusercontent.com/32895781/236963353-001e35df-6f23-45b7-b394-b0e3fa2211a6.png)
+   1. 設定例:<br>
+![image](https://user-images.githubusercontent.com/32895781/236963456-320ebf8e-5c2b-480b-ac1d-a10d337899fb.png)
+   1. デスクトップに保存した設定ファイルをダブルクリックするだけでラズパイへsshできる。<br>
+![image](https://user-images.githubusercontent.com/32895781/236963498-3b45c17f-a1d7-48d3-a467-94cb687daa22.png)
    1. このターミナルでemacsを実行すればWindowsデスクトップにGUIが表示されラズパイ上のソースの直接編集がリモートでできる。
