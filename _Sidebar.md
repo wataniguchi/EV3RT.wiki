@@ -10,6 +10,10 @@
       * [OpenCVライブラリを使うC++サンプルプログラムを動かす](https://github.com/wataniguchi/EV3RT/wiki/プライマリクラス用チームリポジトリ取得と動作確認#opencvライブラリを使うcサンプルプログラムを動かす)
       * [TOPPERS/ASP3ユーザプログラムからLinuxスレッドを生成するサンプルプログラムを動かす](https://github.com/wataniguchi/EV3RT/wiki/プライマリクラス用チームリポジトリ取得と動作確認#toppersasp3ユーザプログラムからlinuxスレッドを生成するサンプルプログラムを動かす)
 
+   * [（参考）Raspberry Pi Camera Module 3の利用](https://github.com/wataniguchi/EV3RT/wiki/（参考）Raspberry-Pi-Camera-Module-3の利用)
+      * [v3カメラの利用準備](https://github.com/wataniguchi/EV3RT/wiki/（参考）Raspberry-Pi-Camera-Module-3の利用#v3カメラの利用準備)
+      * [OpenCVライブラリを使うPythonサンプルプログラムをv3カメラで動かす](https://github.com/wataniguchi/EV3RT/wiki/（参考）Raspberry-Pi-Camera-Module-3の利用#opencvライブラリを使うpythonサンプルプログラムをv3カメラで動かす)
+      * [OpenCVライブラリを使うC++サンプルプログラムをv3カメラで動かす](https://github.com/wataniguchi/EV3RT/wiki/（参考）Raspberry-Pi-Camera-Module-3の利用#opencvライブラリを使うcサンプルプログラムをv3カメラで動かす)
 
 
 
