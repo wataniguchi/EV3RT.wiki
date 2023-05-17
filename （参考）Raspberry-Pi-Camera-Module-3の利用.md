@@ -12,7 +12,7 @@
 
 1. OpenCVサンプルフォルダへ移動する。<br>```pi@peach:~ $ cd ~/etrobo/RasPike/sdk/workspace/test-opencv-cam3```
 
-1. サンプルプログラム"testTraceCam01"を実行する。<br>```pi@peach:~/etrobo/RasPike/sdk/workspace/test-opencv $ python testTraceCam01.py```
+1. サンプルプログラム"testTraceCam01"を実行する。<br>```pi@peach:~/etrobo/RasPike/sdk/workspace/test-opencv-cam3 $ python testTraceCam01.py```
 
 1. サンプルプログラムは無限ループ構造になっている。実行を終了するにはターミナルでctrl-Cを入力する。
 
@@ -30,8 +30,8 @@
 
 1. OpenCVサンプルフォルダへ移動する。<br>```pi@peach:~ $ cd ~/etrobo/RasPike/sdk/workspace/test-opencv-cam3```
 
-1. サンプルプログラム"testTraceCam01"をコンパイル&リンクする。<br>```pi@peach:~/etrobo/RasPike/sdk/workspace/test-opencv $ g++ testTraceCam01.cpp -std=gnu++17 `pkg-config --cflags --libs opencv4` `pkg-config --cflags --libs libcamera` -llccv -I../2023base_pri -o testTraceCam01```
+1. サンプルプログラム"testTraceCam01"をコンパイル&リンクする。<br>```pi@peach:~/etrobo/RasPike/sdk/workspace/test-opencv-cam3 $ g++ testTraceCam01.cpp -std=gnu++17 `pkg-config --cflags --libs opencv4` `pkg-config --cflags --libs libcamera` -llccv -I../2023base_pri -o testTraceCam01```
 
-1. サンプルプログラム"testTraceCam01"を実行する。<br>```pi@peach:~/etrobo/RasPike/sdk/workspace/test-opencv $ ./testTraceCam01```
+1. サンプルプログラム"testTraceCam01"を実行する。<br>```pi@peach:~/etrobo/RasPike/sdk/workspace/test-opencv-cam3 $ ./testTraceCam01```
 
 1. C++のサンプルプログラムは、Pythonと同一のロジックを表現している。
