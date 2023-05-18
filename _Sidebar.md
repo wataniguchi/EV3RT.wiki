@@ -10,7 +10,11 @@
       * [OpenCVライブラリを使うC++サンプルプログラムを動かす](https://github.com/wataniguchi/EV3RT/wiki/チームリポジトリ取得と動作確認#opencvライブラリを使うcサンプルプログラムを動かす)
       * [TOPPERS/ASP3ユーザプログラムからLinuxスレッドを生成するサンプルプログラムを動かす](https://github.com/wataniguchi/EV3RT/wiki/チームリポジトリ取得と動作確認#toppersasp3ユーザプログラムからlinuxスレッドを生成するサンプルプログラムを動かす)
 
-   * [Raspberry Pi ZeroとSPIKEハブの接続](https://github.com/wataniguchi/EV3RT/wiki/Raspberry-Pi-ZeroとSPIKEハブの接続)
+   * [Raspberry Pi Zeroの利用](https://github.com/wataniguchi/EV3RT/wiki/Raspberry-Pi-Zeroの利用)
+      * [Raspberry Pi ZeroとSPIKEハブの接続](https://github.com/wataniguchi/EV3RT/wiki/Raspberry-Pi-Zeroの利用#raspberry-pi-zeroとspikeハブの接続)
+      * [Raspberry Pi Zero用のGPIO設定](https://github.com/wataniguchi/EV3RT/wiki/Raspberry-Pi-Zeroの利用#raspberry-pi-zero用のgpio設定)
+      * [Raspberry Pi Zero用のTOPPERS/ASP3環境設定](https://github.com/wataniguchi/EV3RT/wiki/Raspberry-Pi-Zeroの利用#raspberry-pi-zero用のtoppersasp3環境設定)
+
    * [（参考）Raspberry Pi Camera Module 3の利用](https://github.com/wataniguchi/EV3RT/wiki/（参考）Raspberry-Pi-Camera-Module-3の利用)
       * [v3カメラの利用準備](https://github.com/wataniguchi/EV3RT/wiki/（参考）Raspberry-Pi-Camera-Module-3の利用#v3カメラの利用準備)
       * [OpenCVライブラリを使うPythonサンプルプログラムをv3カメラで動かす](https://github.com/wataniguchi/EV3RT/wiki/（参考）Raspberry-Pi-Camera-Module-3の利用#opencvライブラリを使うpythonサンプルプログラムをv3カメラで動かす)
