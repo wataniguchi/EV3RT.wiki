@@ -65,7 +65,7 @@
    Device not found errno = 2
    make: *** [Makefile:20: start] Error 255
    ```
-   Raspberry Pi Zero上では、シリアルインターフェースは/dev/ttyAMA1ではなく/dev/ttyAMA0となるので、~/etrobo/RasPike/sdk/common/device_config.txtを編集して、"VDEV_SERIAL_DEV_NAME /dev/ttyAMA0"を追加する。<br>
+   Raspberry Pi Zero上で利用するシリアルデバイスは/dev/ttyAMA1ではなく/dev/ttyAMA0となるので、~/etrobo/RasPike/sdk/common/device_config.txtを編集して、"VDEV_SERIAL_DEV_NAME /dev/ttyAMA0"を追加する。<br>
    ```
    DEVICE_CONFIG_TIMER_FD		400
    DEVICE_CONFIG_UART_BASENAME	__ev3rt_uart
