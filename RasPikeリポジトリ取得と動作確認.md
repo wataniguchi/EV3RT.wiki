@@ -1,4 +1,4 @@
-1. [当Wikiの「プライマリクラス用ラズパイ環境構築」の手順](https://github.com/wataniguchi/EV3RT/wiki/プライマリクラス用ラズパイ環境構築)の最終部に従い、ラズパイにX11 forwarding付きでsshする。
+1. [当Wikiの「ラズパイ環境構築」の手順](https://github.com/wataniguchi/EV3RT/wiki/ラズパイ環境構築)の最終部に従い、ラズパイにX11 forwarding付きでsshする。
 
 1. [RasPike Wiki RasPike_checkページの「RasPikeの開発環境準備」の手順](https://github.com/ETrobocon/RasPike/wiki/RasPike_check#raspikeの開発環境準備)に従い、RasPike開発環境をGitHubから取得する。<br>なお、当WikiではRasPike開発環境をホームディレクトリ直下のサブディレクトリ"etrobo"（"work"ではなく）へ配置したものとして記述している。すなわち、workspaceフォルダは"~/etrobo/RasPike/sdk/workspace/"となる。
    ```
