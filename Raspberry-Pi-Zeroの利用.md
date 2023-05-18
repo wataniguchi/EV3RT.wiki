@@ -11,7 +11,8 @@
    | 5 | GPIO 15 (RXD) 10番ピン |
    | 6 | GPIO 14 (TXD) 8番ピン |
 
-   ![Raspberry-Pi-Zero-2-W12](https://github.com/wataniguchi/EV3RT/assets/32895781/197c3d9a-6ad5-4ba5-8844-f9ad0772d3f4)
+   ![Raspberry-Pi-Zero-2-W12](https://github.com/wataniguchi/EV3RT/assets/32895781/197c3d9a-6ad5-4ba5-8844-f9ad0772d3f4)<br>
+   (出典: [ラズベリーパイ（Raspberry Pi）でGPIOピンの配置を簡単に確認する方法](https://sozorablog.com/gpio_pinout/))
 
 # Raspberry Pi Zero用のGPIO設定
 
