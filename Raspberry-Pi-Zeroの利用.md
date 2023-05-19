@@ -1,6 +1,6 @@
 # Raspberry Pi ZeroとSPIKEハブの接続
 
-1. [RasPike Wiki RasPike_checkページの「専用ケーブルによる接続」の手順](https://github.com/ETrobocon/RasPike/wiki/Connect_raspi_spike#専用ケーブルによる接続)に以下の読み替えを行いながら、SPIKEハブとの結線を行う。<br>
+1. [RasPike Wiki Connect_raspi_spikeページの「専用ケーブルによる接続」の手順](https://github.com/ETrobocon/RasPike/wiki/Connect_raspi_spike#専用ケーブルによる接続)に以下の読み替えを行いながら、SPIKEハブとの結線を行う。<br>
 
    | LPF2 | Raspberry Pi GPIOピン |
    | -- | -- |
