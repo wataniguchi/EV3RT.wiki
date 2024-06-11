@@ -3,7 +3,7 @@
    * [PC (Win10) 環境構築](https://github.com/wataniguchi/EV3RT/wiki/PC-(Win10)-環境構築)
    * [PC (Mac) 環境構築](https://github.com/wataniguchi/EV3RT/wiki/PC-(Mac)-環境構築)
    * [ラズパイ環境構築](https://github.com/wataniguchi/EV3RT/wiki/ラズパイ環境構築)
-   * [RasPikeリポジトリ取得と動作確認](https://github.com/wataniguchi/EV3RT/wiki/RasPikeリポジトリ取得と動作確認)
+   * (2024/6/11削除) RasPikeリポジトリ取得と動作確認
    * [チームリポジトリ取得と動作確認](https://github.com/wataniguchi/EV3RT/wiki/チームリポジトリ取得と動作確認)
       * [MSADモード2チームリポジトリを取得する](https://github.com/wataniguchi/EV3RT/wiki/チームリポジトリ取得と動作確認#msadモード2チームリポジトリを取得する)
       * [OpenCVライブラリを使うPythonサンプルプログラムを動かす](https://github.com/wataniguchi/EV3RT/wiki/チームリポジトリ取得と動作確認#opencvライブラリを使うpythonサンプルプログラムを動かす)
