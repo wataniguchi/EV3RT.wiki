@@ -13,4 +13,3 @@
 ![image](https://user-images.githubusercontent.com/32895781/236963456-320ebf8e-5c2b-480b-ac1d-a10d337899fb.png)
    1. デスクトップに保存した設定ファイルをダブルクリックするだけでラズパイへsshできる。<br>
 ![image](https://user-images.githubusercontent.com/32895781/236963498-3b45c17f-a1d7-48d3-a467-94cb687daa22.png)
-   1. このターミナルでemacsを実行すればWindowsデスクトップにGUIが表示されラズパイ上のソースの直接編集がリモートでできる。
