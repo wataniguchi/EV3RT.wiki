@@ -9,4 +9,6 @@
 
 * [プリベースコードの利用](https://app.box.com/file/1808499586814)
 
+* [シミュレータ (Win10・Win11) 環境でのベースコード習熟](https://github.com/wataniguchi/EV3RT/wiki/シミュレータ-(Win10・Win11)-環境でのベースコード習熟)
+
 * [サイドバーを編集](https://github.com/wataniguchi/EV3RT/wiki/_Sidebar/_edit)
