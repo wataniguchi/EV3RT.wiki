@@ -5,7 +5,7 @@
 1. spike-rt-RasPike-ARTをアップグレードする。
    1. ラズパイ上の任意の場所でlibraspike-artを当チーム用のGitHubからcloneして、spike-rt-RasPike-ARTのバイナリである```asp.bin```があるディレクトリへ移動する。<br>
       ```
-      git clone https://github.com/wataniguchi/libraspike-art-python.git
+      git clone https://github.com/wataniguchi/libraspike-art.git
       cd libraspike-art/spike
       python -m venv ../tools/python
       ../tools/python/bin/pip install pyusb
