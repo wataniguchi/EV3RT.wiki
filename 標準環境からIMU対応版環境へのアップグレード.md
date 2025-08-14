@@ -3,7 +3,7 @@
 
 # 手順
 1. spike-rt-RasPike-ARTをアップグレードする。
-   1. ラズパイ上の任意の場所でlibraspike-artをGitHubからcloneして、spike-rt-RasPike-ARTのバイナリである```asp.bin```があるディレクトリへ移動する。<br>
+   1. ラズパイ上の任意の場所でlibraspike-artを当チーム用のGitHubからcloneして、spike-rt-RasPike-ARTのバイナリである```asp.bin```があるディレクトリへ移動する。<br>
       ```
       git clone https://github.com/wataniguchi/libraspike-art-python.git
       cd libraspike-art/spike
