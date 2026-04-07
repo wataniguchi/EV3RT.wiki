@@ -6,8 +6,6 @@
    * [チームリポジトリ取得と動作確認](https://github.com/wataniguchi/EV3RT/wiki/チームリポジトリ取得と動作確認)
       * [MSADモード2チームリポジトリを取得する](https://github.com/wataniguchi/EV3RT/wiki/チームリポジトリ取得と動作確認#msadモード2チームリポジトリを取得する)
       * [OpenCVライブラリを使うPythonサンプルプログラムを動かす](https://github.com/wataniguchi/EV3RT/wiki/チームリポジトリ取得と動作確認#opencvライブラリを使うpythonサンプルプログラムを動かす)
-   * [標準環境からIMU対応版環境へのアップグレード](https://github.com/wataniguchi/EV3RT/wiki/標準環境からIMU対応版環境へのアップグレード)
-   * [IMU対応版環境から標準環境へのダウングレード（ロールバック）](https://github.com/wataniguchi/EV3RT/wiki/IMU対応版環境から標準環境へのダウングレード（ロールバック）)
 
 * [プリベースコードの利用](https://app.box.com/file/1808499586814)
 
