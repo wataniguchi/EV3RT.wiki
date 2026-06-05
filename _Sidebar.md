@@ -7,7 +7,7 @@
       * [MSADモード2チームリポジトリを取得する](https://github.com/wataniguchi/EV3RT/wiki/チームリポジトリ取得と動作確認#msadモード2チームリポジトリを取得する)
       * [OpenCVライブラリを使うPythonサンプルプログラムを動かす](https://github.com/wataniguchi/EV3RT/wiki/チームリポジトリ取得と動作確認#opencvライブラリを使うpythonサンプルプログラムを動かす)
 
-* [プリベースコードの利用](https://app.box.com/file/1808499586814)
+* [ベースコードの利用](https://github.com/wataniguchi/EV3RT/wiki/ベースコードの利用)
 
 * [シミュレータ (Win10・Win11) 環境でのベースコード習熟](https://github.com/wataniguchi/EV3RT/wiki/シミュレータ-(Win10・Win11)-環境でのベースコード習熟)
 
