@@ -1,6 +1,6 @@
 * [home](https://github.com/wataniguchi/EV3RT/wiki)
 * ETロボコン環境構築
-   * [PC (Win10) 環境構築](https://github.com/wataniguchi/EV3RT/wiki/PC-(Win10)-環境構築)
+   * [PC (Win11) 環境構築](https://github.com/wataniguchi/EV3RT/wiki/PC-(Win11)-環境構築)
    * [PC (Mac) 環境構築](https://github.com/wataniguchi/EV3RT/wiki/PC-(Mac)-環境構築)
    * [ラズパイ環境構築](https://github.com/wataniguchi/EV3RT/wiki/ラズパイ環境構築)
    * [チームリポジトリ取得と動作確認](https://github.com/wataniguchi/EV3RT/wiki/チームリポジトリ取得と動作確認)
