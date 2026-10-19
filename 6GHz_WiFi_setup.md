@@ -21,8 +21,8 @@ flowchart TB
     end
 
     Internet --- Router
-    Router -.-|"2.4 / 5 GHz<br/>DHCP lease"| PiBuiltIn
     Router -.-|"2.4 / 5 GHz or wired<br/>DHCP lease, default route"| PCBuiltIn
+    Router -.-|"2.4 / 5 GHz<br/>DHCP lease"| PiBuiltIn
     PiA8000 ===|"6 GHz link<br/>192.168.193.0/26"| PCA8000
 
     classDef optional stroke-dasharray: 5 5
